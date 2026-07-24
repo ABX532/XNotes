@@ -69,7 +69,7 @@ pip install pyperclip pygements prompt-toolkit
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/XNotes.git
+git clone https://github.com/ABX532/XNotes.git
 ```
 
 Enter the project:
